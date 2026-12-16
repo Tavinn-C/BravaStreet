@@ -5,14 +5,21 @@
 
 @custom-variant dark (&:is(.dark *));
 
+/* ---------- Identidade Brava Street ---------- */
 @theme {
+  /* Fontes (carregadas no index.html) */
   --font-oswald: "Oswald", sans-serif;
   --font-anton: "Anton", sans-serif;
   --font-bebas: "Bebas Neue", sans-serif;
   --font-marker: "Permanent Marker", cursive;
-}
-@theme {
   --font-playfair: "Playfair Display", serif;
+
+  /* Cores da marca -> bg-brava-red, text-brava-cream, border-brava-green... */
+  --color-brava-red: #bd1320;
+  --color-brava-dark: #140406;
+  --color-brava-cream: #f3e9df;
+  --color-brava-green: #8faa62;
+  --color-brava-peach: #ffe3c7;
 }
 
 @theme inline {
