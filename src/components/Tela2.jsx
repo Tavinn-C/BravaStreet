@@ -1,7 +1,11 @@
 import Pose from '../assets/Pose.png'
 import Brava from '../assets/Brava.png'
 import { motion } from 'motion/react'
-import StrokeText from './StrokeText.jsx'
+import SplitText from './SplitText.jsx'
+
+const handleAnimationComplete = () => {
+  console.log('All letters have animated!');
+};
 
 export default function Tela2() {
   return (
@@ -9,42 +13,68 @@ export default function Tela2() {
       <div className='mx-auto grid min-h-screen max-w-[1600px] grid-cols-1 gap-8 px-[6vw] pb-0 pt-24 md:grid-cols-2 md:gap-4 md:pt-0'>
         {/* ---------- TEXTO ---------- */}
         <div className='flex flex-col items-start justify-center font-anton md:py-16'>
-          {/* Título com contorno desenhado (StrokeText) */}
-          <h1 className='w-[clamp(18rem,42vw,38rem)]'>
-            <StrokeText
+          <h1 className='w-[clamp(18rem,42vw,38rem)] text-[clamp(4.5rem,8.9vw,8rem)] leading-none tracking-[2px] text-[#f3e9df]'>
+            <SplitText
               text='Streetwear'
-              strokeColor='#ffffff'
-              fillColor='#ffffff'
-              strokeWidth={1.4}
-              fontSize={128}
-              fontWeight={400}
-              fontFamily='Anton'
-              letterSpacing={2}
-              drawDuration={1.6}
-              trigger='mount'
-              hoverRedraw
+              tag='span'
+              className='!whitespace-nowrap'
+              effect='rise'
+              splitType='chars'
+              delay={50}
+              duration={1.25}
+              staggerFrom='start'
+              trigger='load'
+              hoverEffect='lift'
+              loop={false}
+              mask={false}
+              textAlign='left'
+              onLetterAnimationComplete={handleAnimationComplete}
             />
           </h1>
 
-          <motion.h2
-            initial={{ opacity: 0, x: -40 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.8, delay: 1.2 }}
-            className='mt-2 ml-[8vw] whitespace-nowrap text-[clamp(1.5rem,4.2vw,3.75rem)] leading-none text-[#8faa62] md:ml-[7vw]'
-          >
-            feito para quem
-          </motion.h2>
+          <h2 className='mt-2 ml-[8vw] whitespace-nowrap text-[clamp(1.5rem,4.2vw,3.75rem)] leading-none text-[#8faa62] md:ml-[7vw]'>
+            <SplitText
+              text='feito para quem'
+              tag='span'
+              className='!whitespace-nowrap'
+              effect='rise'
+              splitType='chars'
+              delay={50}
+              duration={1.25}
+              staggerFrom='start'
+              trigger='view'
+              hoverEffect='lift'
+              loop={false}
+              mask={false}
+              threshold={0.1}
+              rootMargin='-100px'
+              textAlign='left'
+              onLetterAnimationComplete={handleAnimationComplete}
+            />
+          </h2>
 
-          <motion.p
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 1.6 }}
-            className='mt-2 ml-[4vw] whitespace-nowrap text-[clamp(1.5rem,4.2vw,3.75rem)] leading-none md:ml-[3.5vw]'
-          >
-            não passa despercebido
-          </motion.p>
+          <p className='mt-2 ml-[4vw] whitespace-nowrap text-[clamp(1.5rem,4.2vw,3.75rem)] leading-none md:ml-[3.5vw] text-[#f3e9df]'>
+            <SplitText
+              text='não passa despercebido'
+              tag='span'
+              className='!whitespace-nowrap'
+              effect='rise'
+              splitType='chars'
+              delay={50}
+              duration={1.25}
+              staggerFrom='start'
+              trigger='view'
+              hoverEffect='lift'
+              loop={false}
+              mask={false}
+              threshold={0.1}
+              rootMargin='-100px'
+              textAlign='left'
+              onLetterAnimationComplete={handleAnimationComplete}
+            />
+          </p>
 
-          <button className='mt-8 ml-[8vw] rounded-full border-2 border-[#8faa62] px-5 py-2 text-white transition-colors duration-300 hover:bg-[#8faa62] hover:text-black md:ml-[7vw]'>
+          <button className='mt-8 ml-[8vw] rounded-full border-2 border-[#8faa62] px-5 py-2 text-[#f3e9df] transition-colors duration-300 hover:bg-[#8faa62] hover:text-black md:ml-[7vw]'>
             Saiba mais
           </button>
         </div>
@@ -59,7 +89,7 @@ export default function Tela2() {
           <img
             src={Pose}
             alt='Pose'
-            className='block h-auto max-h-[75vh] w-auto max-w-full object-contain object-bottom md:max-h-[92vh]'
+            className='block h-auto max-h-[75vh] w-auto max-w-full translate-y-[6%] object-contain object-bottom md:max-h-[92vh]'
           />
         </motion.div>
       </div>

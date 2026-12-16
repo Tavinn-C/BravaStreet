@@ -1,6 +1,7 @@
 import Vista from '../assets/vista.png'
 import Sua from '../assets/Sua.png'
 import Brava from '../assets/Brava.png'
+import DepthText from './DepthText';
 
 // Componente precisa começar com letra MAIÚSCULA (antes era "street")
 export default function Tela1() {
@@ -8,8 +9,27 @@ export default function Tela1() {
     <section className='relative min-h-screen overflow-hidden bg-[#bd1320] text-white font-anton uppercase'>
       {/* Mobile: empilha (VISTA, imagem, ATITUDE). Desktop: 3 colunas lado a lado */}
       <div className='mx-auto grid min-h-screen max-w-[1600px] grid-cols-1 items-center gap-4 px-[5vw] py-16 md:grid-cols-3'>
-        <h1 className='text-center leading-none text-[clamp(3rem,9vw,8rem)] md:text-left'>
-          Vista
+        <h1 className='text-center leading-none text-[clamp(3rem,9vw,8rem)] md:text-left text-[#f3e9df]'>
+          <DepthText
+          text="Vista"
+          layers={34}
+          depth={2.4}
+          depthColor="#7c3aed"
+          gradientDepth={false}
+          hoverPush={0.5}
+          float={false}
+          tilt={7.5}
+          pointerTracking
+          smoothing={0.14}
+          perspective={900}
+          autoOrbit
+          orbitSpeed={0.35}
+          fontSize="clamp(3rem, 12cqi, 7rem)"
+          fontWeight={900}
+          shadow
+          outline={false}
+          intro
+          />
         </h1>
 
         {/* A imagem e o "SUA" ficam juntos, então o SUA acompanha a imagem em qualquer tela */}
@@ -22,12 +42,31 @@ export default function Tela1() {
           <img
             src={Sua}
             alt='Sua'
-            className='absolute bottom-[0%] right-[15%] z-0 w-[55%] max-w-[320px] -rotate-[15deg]'
+            className='absolute bottom-[0%] right-[15%] z-0 w-[55%] max-w-[320px] -rotate-[15deg] text-[#f3e9df]'
           />
         </div>
 
-        <h1 className='text-center leading-none text-[clamp(3rem,9vw,8rem)] md:text-right'>
-          Atitude
+        <h1 className='text-center leading-none text-[clamp(3rem,9vw,8rem)] md:text-right text-[#f3e9df]'>
+          <DepthText
+          text="Atitude"
+          layers={34}
+          depth={2.4}
+          depthColor="#7c3aed"
+          gradientDepth={false}
+          hoverPush={0.5}
+          float={false}
+          tilt={7.5}
+          pointerTracking
+          smoothing={0.14}
+          perspective={900}
+          autoOrbit
+          orbitSpeed={0.35}
+          fontSize="clamp(3rem, 12cqi, 7rem)"
+          fontWeight={900}
+          shadow
+          outline={false}
+          intro
+          />
         </h1>
       </div>
 
