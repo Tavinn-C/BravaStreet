@@ -9,7 +9,7 @@ const handleAnimationComplete = () => {
 
 export default function Tela2() {
   return (
-    <section className='relative min-h-screen overflow-hidden bg-[#140406] text-white'>
+    <section className='relative min-h-screen overflow-hidden bg-[#140406]'>
       <div className='mx-auto grid min-h-screen max-w-[1600px] grid-cols-1 gap-8 px-[6vw] pb-0 pt-24 md:grid-cols-2 md:gap-4 md:pt-0'>
         {/* ---------- TEXTO ---------- */}
         <div className='flex flex-col items-start justify-center font-anton md:py-16'>

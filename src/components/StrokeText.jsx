@@ -37,9 +37,9 @@ const getDashPattern = (strokeStyle, dashLength, strokeWidth) => {
 
 const StrokeText = ({
   text = DEFAULT_TEXT,
-  strokeColor = '#A78BFA',
+  strokeColor = '#dab8a2',
   fillColor = 'currentColor',
-  strokeWidth = 1.4,
+  strokeWidth = 1,
   drawDuration = 1.6,
   fillDelay = 0.2,
   stagger = 0.05,
@@ -48,9 +48,9 @@ const StrokeText = ({
   fillMode = 'wipe',
   wipeFrom = 'left',
   fontSize = 128,
-  fontWeight = 800,
+  fontWeight = 100,
   fontFamily = 'inherit',
-  letterSpacing = -4,
+  letterSpacing = 1,
   reverse = false,
   strokeStyle = 'solid',
   dashLength = 10,
